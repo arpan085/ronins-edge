@@ -6,8 +6,8 @@ hand-built valley.
 
 THIS PROJECT WAS STARTED ON MID 2026, but later i stopped in this project 
 
-this game was getting build in godot engine with the help of model opus 5.5. i have some video from testiog
+this game was getting build in godot engine with the help of model opus 5.5. i have some video from testing
 https://youtu.be/iP5nIO5Wnsk?si=LemdNekgPMnzw82y 
-the actual game is little more advance and good in graphics than the test videp.
+the actual game is little more advance and good in graphics than the test video.
 
-PROJECT CLOSED FOR NOW 
+PROJECT CLOSED FOR NOW!!!!
